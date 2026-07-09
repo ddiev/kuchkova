@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat';
+    margin: 0;
+    overflow-x: hidden;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navigation {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+.list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    background-color: rgb(89, 0, 255);
+}
+
+.ordebtn {
+    display: inline-block;
+    padding: 20px 35px;
+    border-radius: 50px;
+    margin: 20px;
+    white-space: nowrap;
+}
+
+.qwerty {
+    display: inline-block;
+    padding: 20px 35px;
+    border-radius: 50px;
+    margin-top: 20px;
+}
+
+.anir {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.anir-dog {
+    width: 40%;
+    max-width: 400px;
+    height: auto;
+}
+
+.uslugi {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.uslugi h2 {
+    font-size: 40px;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .navigation {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .list {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+
+    .ordebtn {
+        margin: 10px 0;
+    }
+
+    .anir {
+        flex-direction: column;
+    }
+
+    .anir h1 {
+        font-size: 28px;
+    }
+
+    .anir-dog {
+        width: 70%;
+    }
+
+    .uslugi h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 420px) {
+    .anir h1 {
+        font-size: 22px;
+    }
+
+    .uslugi h2 {
+        font-size: 24px;
+    }
+}
